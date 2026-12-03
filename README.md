@@ -2,6 +2,8 @@
 
 DeskMate is a Windows WPF chat client backed by a local service that hosts the Microsoft Copilot SDK.
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the component diagrams, request flows, secret handling, current limitations, and a presentation-ready explanation.
+
 ## Projects
 
 - `src/DeskMate.Desktop` — WPF client targeting .NET Framework 4.6.2.
