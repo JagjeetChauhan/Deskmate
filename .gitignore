@@ -1,0 +1,13 @@
+# Visual Studio user and workspace files
+.vs/
+*.user
+*.suo
+*.slnLaunch.user
+
+# Build outputs
+**/bin/
+**/obj/
+
+# Local-only application settings
+appsettings.Local.json
+appsettings.Development.json
